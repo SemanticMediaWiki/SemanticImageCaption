@@ -1,0 +1,10 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"semantic-imagecaption-desc": "تشریحاں توں تصویر سرخیاں بݨاوݨ دی سپورٹ کیتے Semantic MediaWiki ایکسٹینشن۔",
+	"semantic-imagecaption-rule-schema-description": "ایہ سکیما قسم انہاں قاعدیاں دی تعریف دی سپورٹ کریندی ہے جو تصویری سرخیاں کیویں حاصل تے تبدیل کیتیاں ویندیاں ہن تے ایہ [https://www.semantic-mediawiki.org/wiki/Extension:Semantic_Image_Caption Semantic Image Caption] ایکسٹینشن ݙیندی ہے۔",
+	"semantic-imagecaption-figures": "<b>شکل $1:</b>"
+}
